@@ -1,0 +1,7 @@
+name: notify-attention
+manifest_version: 1
+version: 0.1.0
+description: Play macOS Glass when Hermes needs user attention for clarify prompts or dangerous-command approval.
+author: ChanHong Kim (Ally's Accessibility Lab)
+provides_hooks:
+  - pre_tool_call
