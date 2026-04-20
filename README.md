@@ -83,13 +83,13 @@ Useful built-in macOS sounds include:
 
 ## Relationship to notify-tink
 
-`notify-tink` is for long response completion alerts.
-`notify-attention` is for moments when Hermes needs user attention right now.
+[`notify-tink`](https://github.com/andrea9292/notify-tink) is for long response completion alerts.
+[`notify-attention`](https://github.com/andrea9292/notify-attention) is for moments when Hermes needs user attention right now.
 
 They are designed to be installable together.
 A common setup is:
-- `notify-tink` for long-turn completion
-- `notify-attention` for clarify and approval prompts
+- [`notify-tink`](https://github.com/andrea9292/notify-tink) for long-turn completion
+- [`notify-attention`](https://github.com/andrea9292/notify-attention) for clarify and approval prompts
 
 ## Notes
 
@@ -184,13 +184,13 @@ hermes chat -Q -q "Use the terminal tool to run exactly: bash -lc 'true'"
 
 ## notify-tink와의 관계
 
-`notify-tink`는 긴 응답 완료 알림용입니다.
-`notify-attention`은 Hermes가 지금 당장 사용자 주의를 필요로 할 때를 위한 플러그인입니다.
+[`notify-tink`](https://github.com/andrea9292/notify-tink)는 긴 응답 완료 알림용입니다.
+[`notify-attention`](https://github.com/andrea9292/notify-attention)은 Hermes가 지금 당장 사용자 주의를 필요로 할 때를 위한 플러그인입니다.
 
 두 플러그인은 함께 설치할 수 있도록 설계했습니다.
 권장 조합은 다음과 같습니다.
-- `notify-tink` = 긴 턴 완료 알림
-- `notify-attention` = 선택/승인 필요 알림
+- [`notify-tink`](https://github.com/andrea9292/notify-tink) = 긴 턴 완료 알림
+- [`notify-attention`](https://github.com/andrea9292/notify-attention) = 선택/승인 필요 알림
 
 ## 참고
 
